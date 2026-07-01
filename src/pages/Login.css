@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-wrapper {
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  background-color: #192e36; /* Your specific color */
+}
+
+.login-left {
+  padding: 40px;
+}
+
+.highlight-text {
+  color: #fbbf24; 
+}
+
+.login-left h1 {
+  font-size: 3.8rem;
+  font-weight: 800;
+  color: white;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.login-left p {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 20px;
+  max-width: 480px;
+}
+
+/* Card Styling - Ultra Clean */
+.login-card {
+  background: #ffffff;
+  padding: 60px 45px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.credentials-text {
+  font-size: 1.1rem;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.small-label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.custom-input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1.5px solid #e5e7eb;
+  background-color: #f9fafb;
+  transition: all 0.2s;
+}
+
+.custom-input:focus {
+  border-color: #fbbf24;
+  background-color: #ffffff;
+  box-shadow: none;
+}
+
+.btn-primary {
+  background-color: #192e36; /* Matching background for consistency */
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #122229;
+  opacity: 0.9;
+}
+
+.floating-img {
+  max-height: 320px;
+  margin-top: 50px;
+  opacity: 0.9;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+@media (max-width: 991px) {
+  .login-card {
+    margin: 20px;
+    padding: 40px 30px;
+  }
+}

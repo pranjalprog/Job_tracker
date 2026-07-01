@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "company": "Google",
+      "role": "Frontend Developer",
+      "status": "Applied"
+    },
+    {
+      "id": 2,
+      "company": "Amazon",
+      "role": "React Developer",
+      "status": "Interview"
+    }
+  ]
+}

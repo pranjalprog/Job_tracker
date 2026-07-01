@@ -1,0 +1,65 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  display: block; 
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f8fafc; 
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Dark mode base */
+.dark-mode {
+  background-color: #0d1117;
+  color: #e6edf3;
+}
+
+/* Cards & containers */
+.dark-mode .glass-table-card,
+.dark-mode .login-card,
+.dark-mode .modern-stat-box {
+  background: #161b22 !important;
+  color: #e6edf3;
+}
+
+/* Table */
+.dark-mode table {
+  color: #e6edf3;
+}
+
+.dark-mode th {
+  background-color: #161b22;
+}
+
+.dark-mode td {
+  background-color: #0d1117;
+}
+
+/* Inputs */
+.dark-mode input,
+.dark-mode select {
+  background-color: #161b22;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+}
